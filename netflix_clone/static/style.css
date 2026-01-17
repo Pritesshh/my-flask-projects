@@ -1,0 +1,286 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #141414;
+  color: white;
+}
+
+/* ===== NETFLIX GRID BACKGROUND ===== */
+.netflix-bg {
+  background:
+    linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+    url("/static/movies/netflix-bg.jpg");
+  background-size: cover;
+  background-position: center;
+  animation: bgZoom 25s ease-in-out infinite alternate;
+}
+
+@keyframes bgZoom {
+  from { background-size: 100%; }
+  to { background-size: 115%; }
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 70px;
+  padding: 0 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(to bottom, rgba(0,0,0,.7), transparent);
+  z-index: 100;
+}
+
+.nav-left {
+  color: #e50914;
+  font-size: 28px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.btn-outline {
+  border: 1px solid white;
+  padding: 8px 18px;
+  color: white;
+  text-decoration: none;
+  border-radius: 3px;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.btn-outline:hover {
+  background: white;
+  color: #141414;
+}
+
+/* ===== HERO ===== */
+.hero {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+}
+
+.hero-content {
+  max-width: 700px;
+  animation: fadeInUp 2s ease forwards;
+  opacity: 0;
+}
+
+.hero-content h1 {
+  font-size: 3.5rem;
+  font-weight: 900;
+  margin-bottom: 15px;
+  animation: fadeIn 2s ease forwards;
+}
+
+.hero-content h3 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  animation: fadeIn 2.5s ease forwards;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  animation: fadeIn 3s ease forwards;
+}
+
+/* Fade In Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px);}
+  to { opacity: 1; transform: translateY(0);}
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(50px);}
+  to { opacity: 1; transform: translateY(0);}
+}
+
+/* ===== LOGIN ===== */
+.login-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(to bottom, #141414 0%, #1f1f1f 100%);
+}
+
+.login-box {
+  background: rgba(0,0,0,0.85);
+  padding: 60px 50px;
+  width: 100%;
+  max-width: 420px;
+  border-radius: 6px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.7);
+  animation: fadeInUp 1.5s ease forwards;
+}
+
+.login-box h2 {
+  margin-bottom: 30px;
+  font-size: 2rem;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 15px;
+  margin-bottom: 20px;
+  border: none;
+  border-radius: 3px;
+  font-size: 16px;
+  background: #1f1f1f;
+  color: white;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.login-box input:focus {
+  outline: none;
+  background: #292929;
+  transform: scale(1.02);
+}
+
+.login-box button {
+  width: 100%;
+  padding: 15px;
+  background: #e50914;
+  border: none;
+  font-size: 18px;
+  color: white;
+  cursor: pointer;
+  border-radius: 3px;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.login-box button:hover {
+  background: #b0060f;
+  transform: scale(1.05);
+}
+
+/* ===== MOVIES GRID ===== */
+.movies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  padding: 50px;
+}
+
+.movie-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.movie-card img {
+  width: 100%;
+  display: block;
+  border-radius: 6px;
+  transition: transform 0.5s ease, filter 0.5s ease;
+}
+
+.movie-card:hover {
+  transform: scale(1.1);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.8);
+}
+
+.movie-card:hover img {
+  transform: scale(1.15) rotate(1deg);
+  filter: brightness(1.1);
+}
+
+.movie-title {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  text-align: center;
+  padding: 8px 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.85), transparent);
+  font-weight: bold;
+  font-size: 1rem;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.movie-card:hover .movie-title {
+  transform: translateY(-5px);
+  background: linear-gradient(to top, rgba(0,0,0,1), transparent);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .hero-content h1 { font-size: 2.5rem; }
+  .hero-content h3 { font-size: 1.4rem; }
+  .movies-grid { padding: 30px; gap: 10px; }
+}
+
+
+.email-form {
+  display: flex;
+  width: 60%;
+  max-width: 700px;
+  margin: 0 auto; /* center the form */
+  gap: 5px; /* add small gap between input and button */
+}
+
+.email-form input {
+  flex: 1;
+  padding: 15px;
+  border: none;
+  font-size: 16px;
+  border-radius: 3px 0 0 3px; /* round left corners */
+}
+
+.email-form button {
+  background: #e50914;
+  border: none;
+  padding: 15px 25px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 0 3px 3px 0; /* round right corners */
+  transition: background 0.3s ease;
+}
+
+.email-form button:hover {
+  background: #b0060f;
+}
+
+
+/* ===== FINAL MOVIES GRID FIX ===== */
+.movies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+  padding: 40px;
+}
+.movie-card {
+  height: 300px; /* Iske bina image 0px ki ho jati h */
+  position: relative;
+  background: #333;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.movie-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.movie-title {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  text-align: center;
+  padding: 10px 0;
+  background: rgba(0,0,0,0.7);
+  font-weight: bold;
+  font-size: 1rem;
+}

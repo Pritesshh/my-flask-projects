@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+
+{% block title %}Netflix – Watch TV Shows{% endblock %}
+
+{% block nav_right %}
+<a class="btn-outline" href="/login">Sign In</a>
+{% endblock %}
+
+{% block content %}
+<section class="hero netflix-bg">
+  <div class="hero-content slide-up">
+    <h1>Unlimited movies, TV shows and more</h1>
+    <h3>Watch anywhere. Cancel anytime.</h3>
+    <p>Ready to watch? Enter your email.</p>
+
+    <div class="email-form">
+      <input type="email" placeholder="Email address">
+      <button>Get Started</button>
+    </div>
+  </div>
+</section>
+{% endblock %}

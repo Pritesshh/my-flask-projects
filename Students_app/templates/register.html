@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyFlow | Join Us</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body { background: linear-gradient(135deg, #9A8F97 0%, #E9E3E6 100%); height: 100vh; display: flex; align-items: center; }
+        .register-card { border-radius: 20px; border: none; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+        .btn-custom { background-color: #9A8F97; border: none; color: white; padding: 12px; border-radius: 10px; transition: 0.3s; }
+        .btn-custom:hover { background-color: #7d737a; transform: translateY(-2px); }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-md-5">
+                <div class="card register-card p-4">
+                    <div class="text-center mb-4">
+                        <i class="fas fa-user-plus fa-3x mb-2" style="color: #9A8F97;"></i>
+                        <h2 class="fw-bold">Create Account</h2>
+                        <p class="text-muted">Join StudyFlow and start tracking</p>
+                    </div>
+                    
+                    <form action="/register" method="POST">
+                        <div class="form-floating mb-3">
+                            <input type="text" name="username" class="form-control shadow-sm border-0 bg-light" id="regUser" placeholder="Username" required>
+                            <label for="regUser">New Username</label>
+                        </div>
+                        <div class="form-floating mb-4">
+                            <input type="password" name="password" class="form-control shadow-sm border-0 bg-light" id="regPass" placeholder="Password" required>
+                            <label for="regPass">Set Password</label>
+                        </div>
+                        <button type="submit" class="btn btn-custom w-100 fw-bold mb-3 shadow">REGISTER NOW</button>
+                    </form>
+                    <div class="text-center">
+                        <p class="small mb-0">Already a member? <a href="/login" class="text-decoration-none fw-bold" style="color: #9A8F97;">Login Here</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

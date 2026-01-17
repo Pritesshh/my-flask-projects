@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pritesh Sahare | Python Developer</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700;800&family=Fira+Code:wght@500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-white" href="#">&lt; PRITESH /&gt;</a>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto fw-medium">
+                    <li class="nav-item"><a class="nav-link mx-2" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link mx-2" href="#projects">Work</a></li>
+                    <li class="nav-item"><a class="nav-link mx-2" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero-section d-flex align-items-center justify-content-center text-center">
+        <div class="container" data-aos="zoom-out">
+            <h6 class="text-accent mb-3 tracking-widest" style="color: #c6ac8f;">PYTHON DEVELOPER</h6>
+            <h1 class="display-1 fw-extrabold mb-4">Building Scalable <br><span class="text-gradient">Backend Systems.</span></h1>
+            <p class="lead text-secondary mx-auto mb-5" style="max-width: 700px; color: #9ca3af !important;">
+                Specializing in Flask, Data Automation, and High-Performance Scripting. 
+                I turn complex logic into clean, efficient code.
+            </p>
+            <div class="d-flex justify-content-center gap-3">
+                <a href="#projects" class="btn btn-lg btn-accent px-5 py-3">View Projects</a>
+                <a href="#contact" class="btn btn-lg btn-outline-light px-5 py-3">Let's Talk</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="projects" class="py-100 container">
+        <div class="mb-5" data-aos="fade-right">
+            <h2 class="display-4 fw-bold text-white">Recent Works</h2>
+            <div class="divider"></div>
+        </div>
+
+        <div class="row g-5">
+            <div class="col-lg-6" data-aos="fade-up">
+                <div class="work-card">
+                    <div class="work-img">
+                        <img src="https://images.pexels.com/photos/17483874/pexels-photo-17483874.png?auto=compress&cs=tinysrgb&w=1200" alt="AI Project">
+                    </div>
+                    <div class="work-content">
+                        <span class="badge mb-2">Python / OpenCV</span>
+                        <h3 class="text-white mt-3">AI Thumbnail Generator</h3>
+                        <p style="color: #9ca3af;">Automating visual content creation with Computer Vision.</p>
+                        <a href="#" class="btn-link">Case Study <i class="fas fa-chevron-right ms-1"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+                <div class="work-img">
+    <img src="https://img.freepik.com/premium-photo/analytics-data-management-systems-business-analytics-data-management-systems-make-reports-with-kpi-metrics-connected-database-technology-finance_162459-4696.jpg" 
+         alt="Data Management Systems" 
+         loading="lazy">
+</div>
+                    <div class="work-content">
+                        <span class="badge mb-2">Pandas / NumPy</span>
+                        <h3 class="text-white mt-3">Data Insights Engine</h3>
+                        <p style="color: #9ca3af;">Extracting intelligence from raw datasets with 99% accuracy.</p>
+                        <a href="#" class="btn-link">View Demo <i class="fas fa-chevron-right ms-1"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6" data-aos="fade-up">
+                <div class="work-card">
+                    <div class="work-img">
+                        <img src="https://images.pexels.com/photos/1089438/pexels-photo-1089438.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Scraping">
+                    </div>
+                    <div class="work-content">
+                        <span class="badge mb-2">BeautifulSoup / Selenium</span>
+                        <h3 class="text-white mt-3">Web Intelligence Scraper</h3>
+                        <p style="color: #9ca3af;">Real-time price tracking and data harvesting scripts.</p>
+                        <a href="#" class="btn-link">GitHub <i class="fas fa-chevron-right ms-1"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="py-5 text-center bg-darker mt-5">
+        <div class="container" data-aos="fade-up">
+            <h2 class="text-white mb-4">Let's Build Something Together</h2>
+            <a href="mailto:pritesh.sahare@email.com" class="h4 text-accent text-decoration-none" style="color: #c6ac8f;">pritesh.sahare@email.com</a>
+            <div class="mt-4 social-links">
+                <a href="#" class="mx-3 fs-3"><i class="fab fa-github"></i></a>
+                <a href="#" class="mx-3 fs-3"><i class="fab fa-linkedin"></i></a>
+            </div>
+            <p class="mt-5 text-muted small">&copy; 2026 Pritesh Sahare.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+    </script>
+</body>
+</html>

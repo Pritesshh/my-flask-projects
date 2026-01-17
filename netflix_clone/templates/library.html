@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="library" style="padding-top: 100px; background-color: #141414; min-height: 100vh;">
+  <h2 class="row-title" style="margin-left: 50px; color: white; margin-bottom: 20px;">Trending Now</h2>
+  <div class="movies-grid"> 
+    {% for movie in movies %}
+    <div class="movie-card">
+        <img src="{{ url_for('static', filename='movies/' + movie[1]) }}" alt="{{ movie[0] }}">
+        <div class="movie-title">{{ movie[0] }}</div>
+    </div>
+    {% endfor %} </div>
+</section>
+{% endblock %}
